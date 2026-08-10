@@ -22,5 +22,3 @@
 ## Butter Dosa
 * Dosa Batter
 * Butter
-* Tomato paste
-* Ghee
