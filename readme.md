@@ -23,3 +23,4 @@
 * Dosa Batter
 * Butter
 * Tomato paste
+* Ghee
