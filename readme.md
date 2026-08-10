@@ -18,3 +18,6 @@
 * Dosa Batter
 * Oil
 * Aloo Masala
+
+## Butter Dosa
+* Dosa Batter
