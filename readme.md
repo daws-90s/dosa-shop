@@ -12,3 +12,4 @@
 ## Egg Dosa
 * Dosa Batter
 * Oil
+* 1 Egg
